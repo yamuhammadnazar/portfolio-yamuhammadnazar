@@ -118,6 +118,33 @@ export default function App() {
           </div>
         </section>
 
+        {/* Key Stats Section (Statistik Angka Kunci) */}
+        <section className="py-12 px-6 md:px-16 bg-slate-950/20 border-y border-slate-800/60">
+          <div className="max-w-4xl grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+            
+            <div className="p-4 rounded-xl bg-slate-800/30 border border-slate-700/40">
+              <div className="text-3xl md:text-4xl font-bold text-teal-400 font-mono">3.75</div>
+              <div className="text-xs text-slate-400 mt-1 uppercase tracking-wider font-medium">IPK S1</div>
+            </div>
+
+            <div className="p-4 rounded-xl bg-slate-800/30 border border-slate-700/40">
+              <div className="text-3xl md:text-4xl font-bold text-teal-400 font-mono">1+</div>
+              <div className="text-xs text-slate-400 mt-1 uppercase tracking-wider font-medium">Tahun Pengalaman</div>
+            </div>
+
+            <div className="p-4 rounded-xl bg-slate-800/30 border border-slate-700/40">
+              <div className="text-3xl md:text-4xl font-bold text-teal-400 font-mono">5+</div>
+              <div className="text-xs text-slate-400 mt-1 uppercase tracking-wider font-medium">Proyek & Sistem</div>
+            </div>
+
+            <div className="p-4 rounded-xl bg-slate-800/30 border border-slate-700/40">
+              <div className="text-3xl md:text-4xl font-bold text-teal-400 font-mono">4+</div>
+              <div className="text-xs text-slate-400 mt-1 uppercase tracking-wider font-medium">Pengalaman Organisasi</div>
+            </div>
+
+          </div>
+        </section>
+
         {/* Education Section */}
         <section id="education" className="py-24 px-6 md:px-16">
           <div className="max-w-4xl">
@@ -174,7 +201,7 @@ export default function App() {
                     </span>
                   </div>
                   <span className="text-xs font-mono text-teal-300 bg-slate-900/80 px-3 py-1.5 rounded-lg border border-slate-800">
-                    Nov 2025 - Mei 2026
+                    Nov 2025 - Saat ini
                   </span>
                 </div>
                 <p className="text-xs text-slate-400 mb-3">Pontianak Tenggara, Kalimantan Barat &bull; Di lokasi</p>
