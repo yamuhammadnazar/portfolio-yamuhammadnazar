@@ -94,11 +94,9 @@ export default function App() {
             <div className="grid md:grid-cols-3 gap-8 items-center">
               <div className="md:col-span-2 text-slate-300 leading-relaxed space-y-4">
                 <p>
-                  Saya memiliki latar belakang pendidikan di bidang Teknik Informatika dengan ketertarikan mendalam pada pengembangan perangkat lunak, pemrograman web modern, dan desain antarmuka.
+                    Saya memiliki latar belakang pendidikan Teknik Informatika dengan ketertarikan pada teknologi informasi, pengembangan perangkat lunak, dan pemecahan masalah. Terbiasa merancang dan mengembangkan sistem dari tahap perencanaan hingga deployment serta memiliki ketertarikan pada desain antarmuka. Pengalaman organisasi turut mengembangkan kemampuan komunikasi, kerja sama tim, koordinasi, dan tanggung jawab.
                 </p>
-                <p>
-                  Terbiasa merancang sistem dari awal hingga tahap deployment, baik menggunakan PHP Native, framework Laravel, maupun teknologi frontend seperti React, serta mengintegrasikan tata letak visual menggunakan Figma dan Canva.
-                </p>
+           
               </div>
               <div className="bg-slate-800/60 p-6 rounded-2xl border border-slate-700/60 text-center">
                 <div className="w-20 h-20 bg-teal-500/20 text-teal-400 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">
@@ -118,7 +116,7 @@ export default function App() {
               <span className="text-teal-400 font-mono text-xl">02.</span> Keahlian & Teknologi
             </h2>
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
-              {['PHP & Laravel', 'React & Vite', 'Tailwind & Bootstrap', 'JavaScript (ES6+)', 'MySQL / Database', 'Figma UI/UX', 'Canva Design', 'Git & GitHub'].map((skill, index) => (
+              {['PHP Native', 'React & Vite', 'Tailwind & Bootstrap', 'JavaScript (ES6+)', 'MySQL / Database', 'Figma UI/UX', 'Canva Design', 'Git & GitHub'].map((skill, index) => (
                 <div key={index} className="p-4 rounded-xl bg-slate-800/40 border border-slate-700/60 text-center hover:border-teal-500/50 transition">
                   <span className="font-semibold text-slate-200">{skill}</span>
                 </div>
