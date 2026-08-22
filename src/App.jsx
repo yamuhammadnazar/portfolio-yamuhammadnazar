@@ -62,7 +62,7 @@ export default function App() {
       {/* Main Content Area */}
       <main className={`flex-1 flex flex-col min-h-screen pt-16 transition-all duration-300 ease-in-out ${sidebarOpen ? 'md:ml-72' : 'md:ml-0'}`}>
 
-        {/* Hero Section (Diubah posisinya menjadi rata kiri / text-left dengan max-w dan padding yang disesuaikan) */}
+        {/* Hero Section */}
         <section className="min-h-screen flex items-center px-6 md:px-16 py-20">
           <div className="max-w-3xl text-left">
             <span className="inline-block py-1 px-3 rounded-full bg-teal-500/10 text-teal-400 text-xs font-semibold tracking-wider uppercase mb-4 border border-teal-500/25">
@@ -94,9 +94,8 @@ export default function App() {
             <div className="grid md:grid-cols-3 gap-8 items-center">
               <div className="md:col-span-2 text-slate-300 leading-relaxed space-y-4">
                 <p>
-                    Saya memiliki latar belakang pendidikan Teknik Informatika dengan ketertarikan pada teknologi informasi, pengembangan perangkat lunak, dan pemecahan masalah. Terbiasa merancang dan mengembangkan sistem dari tahap perencanaan hingga deployment serta memiliki ketertarikan pada desain antarmuka. Pengalaman organisasi turut mengembangkan kemampuan komunikasi, kerja sama tim, koordinasi, dan tanggung jawab.
+                  Saya memiliki latar belakang pendidikan Teknik Informatika dengan ketertarikan pada teknologi informasi, pengembangan perangkat lunak, dan pemecahan masalah. Terbiasa merancang dan mengembangkan sistem dari tahap perencanaan hingga deployment serta memiliki ketertarikan pada desain antarmuka. Pengalaman organisasi turut mengembangkan kemampuan komunikasi, kerja sama tim, koordinasi, dan tanggung jawab.
                 </p>
-           
               </div>
               <div className="bg-slate-800/60 p-6 rounded-2xl border border-slate-700/60 text-center">
                 <div className="w-20 h-20 bg-teal-500/20 text-teal-400 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">
@@ -115,13 +114,35 @@ export default function App() {
             <h2 className="text-2xl md:text-3xl font-bold text-white mb-10 flex items-center gap-3">
               <span className="text-teal-400 font-mono text-xl">02.</span> Keahlian & Teknologi
             </h2>
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
-              {['PHP Native', 'React & Vite', 'Tailwind & Bootstrap', 'JavaScript (ES6+)', 'MySQL / Database', 'Figma UI/UX', 'Canva Design', 'Git & GitHub'].map((skill, index) => (
-                <div key={index} className="p-4 rounded-xl bg-slate-800/40 border border-slate-700/60 text-center hover:border-teal-500/50 transition">
-                  <span className="font-semibold text-slate-200">{skill}</span>
-                </div>
-              ))}
+            
+            {/* Hard Skills */}
+            <div className="mb-10">
+              <h3 className="text-lg font-semibold text-teal-400 mb-4 flex items-center gap-2">
+                <span className="w-2 h-2 rounded-full bg-teal-400"></span> Hard Skills (Teknis)
+              </h3>
+              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+                {['PHP Native', 'Laravel', 'React & Vite', 'Tailwind & Bootstrap', 'JavaScript (ES6+)', 'MySQL / Database', 'Figma UI/UX', 'Canva Design', 'Git & GitHub'].map((skill, index) => (
+                  <div key={index} className="p-4 rounded-xl bg-slate-800/40 border border-slate-700/60 text-center hover:border-teal-500/50 transition">
+                    <span className="font-semibold text-slate-200">{skill}</span>
+                  </div>
+                ))}
+              </div>
             </div>
+
+            {/* Soft Skills */}
+            <div>
+              <h3 className="text-lg font-semibold text-teal-400 mb-4 flex items-center gap-2">
+                <span className="w-2 h-2 rounded-full bg-teal-400"></span> Soft Skills (Interpersonal)
+              </h3>
+              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+                {['Komunikasi Efektif', 'Kerja Sama Tim', 'Koordinasi & Tim', 'Problem Solving', 'Manajemen Waktu', 'Tanggung Jawab'].map((skill, index) => (
+                  <div key={index} className="p-4 rounded-xl bg-slate-800/40 border border-slate-700/60 text-center hover:border-teal-500/50 transition">
+                    <span className="font-semibold text-slate-200">{skill}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+
           </div>
         </section>
 
