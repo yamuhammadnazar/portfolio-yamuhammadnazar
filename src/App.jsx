@@ -1,0 +1,190 @@
+import React, { useState } from 'react';
+
+export default function App() {
+  const [sidebarOpen, setSidebarOpen] = useState(false);
+
+  return (
+    <div className="bg-slate-900 text-slate-100 antialiased selection:bg-teal-500 selection:text-white min-h-screen flex flex-col md:flex-row relative overflow-x-hidden">
+      
+      {/* Top Header untuk Toggle Sidebar */}
+      <header className="fixed top-0 left-0 right-0 z-50 bg-slate-950/90 backdrop-blur-md px-6 h-16 border-b border-slate-800 flex items-center justify-between">
+        <div className="flex items-center gap-4">
+          <button 
+            onClick={() => setSidebarOpen(!sidebarOpen)}
+            className="text-slate-300 hover:text-teal-400 focus:outline-none p-2 rounded-lg bg-slate-900 border border-slate-800 transition"
+            title="Toggle Sidebar"
+          >
+            <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              {sidebarOpen ? (
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h16M4 18h7" />
+              ) : (
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h16M4 18h16" />
+              )}
+            </svg>
+          </button>
+
+          <a href="#" className="font-bold text-xl tracking-wider text-teal-400">
+            yamuhammadnazar<span className="text-white">.dev</span>
+          </a>
+        </div>
+
+        <div className="text-xs text-slate-400 hidden sm:block">
+          Portfolio &bull; React & Tailwind
+        </div>
+      </header>
+
+      {/* Sidebar */}
+      <aside className={`fixed top-16 bottom-0 left-0 z-40 w-72 bg-slate-950 border-r border-slate-800 p-8 flex flex-col justify-between transition-transform duration-300 ease-in-out ${sidebarOpen ? 'translate-x-0' : '-translate-x-full'}`}>
+        <div>
+          <div className="text-xs font-mono uppercase tracking-wider text-slate-500 mb-6">Menu Navigasi</div>
+          <nav className="flex flex-col space-y-6 text-sm font-medium text-slate-400">
+            <a href="#about" onClick={() => setSidebarOpen(false)} className="hover:text-teal-400 transition flex items-center gap-3">
+              <span className="text-teal-400 font-mono text-xs">01.</span> Tentang Saya
+            </a>
+            <a href="#skills" onClick={() => setSidebarOpen(false)} className="hover:text-teal-400 transition flex items-center gap-3">
+              <span className="text-teal-400 font-mono text-xs">02.</span> Keahlian
+            </a>
+            <a href="#projects" onClick={() => setSidebarOpen(false)} className="hover:text-teal-400 transition flex items-center gap-3">
+              <span className="text-teal-400 font-mono text-xs">03.</span> Proyek
+            </a>
+            <a href="#contact" onClick={() => setSidebarOpen(false)} className="hover:text-teal-400 transition flex items-center gap-3">
+              <span className="text-teal-400 font-mono text-xs">04.</span> Kontak
+            </a>
+          </nav>
+        </div>
+
+        <div className="text-xs text-slate-500 pt-6 border-t border-slate-900">
+          <p>Based in West Kalimantan</p>
+          <p className="mt-1">&copy; 2026 Ya' Muhammad Nazar</p>
+        </div>
+      </aside>
+
+      {/* Main Content Area */}
+      <main className={`flex-1 flex flex-col min-h-screen pt-16 transition-all duration-300 ease-in-out ${sidebarOpen ? 'md:ml-72' : 'md:ml-0'}`}>
+
+        {/* Hero Section (Diubah posisinya menjadi rata kiri / text-left dengan max-w dan padding yang disesuaikan) */}
+        <section className="min-h-screen flex items-center px-6 md:px-16 py-20">
+          <div className="max-w-3xl text-left">
+            <span className="inline-block py-1 px-3 rounded-full bg-teal-500/10 text-teal-400 text-xs font-semibold tracking-wider uppercase mb-4 border border-teal-500/25">
+              Informatics Engineering & Web Developer
+            </span>
+            <h1 className="text-4xl md:text-6xl font-bold tracking-tight text-white mb-6">
+              Halo, saya <span className="text-teal-400">Ya' Muhammad Nazar</span>.
+            </h1>
+            <p className="text-lg text-slate-400 mb-8 leading-relaxed">
+              Berpengalaman membangun aplikasi web fungsional menggunakan PHP, Laravel, React, serta merancang antarmuka pengguna yang bersih dan intuitif.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4 justify-start">
+              <a href="#projects" className="px-6 py-3 rounded-xl bg-teal-500 text-slate-950 font-semibold hover:bg-teal-400 transition text-center shadow-lg shadow-teal-500/20">
+                Lihat Proyek
+              </a>
+              <a href="#contact" className="px-6 py-3 rounded-xl bg-slate-800 text-slate-200 font-semibold hover:bg-slate-700 transition text-center border border-slate-700">
+                Hubungi Saya
+              </a>
+            </div>
+          </div>
+        </section>
+
+        {/* About Section */}
+        <section id="about" className="py-24 px-6 md:px-16 bg-slate-950/40">
+          <div className="max-w-4xl">
+            <h2 className="text-2xl md:text-3xl font-bold text-white mb-6 flex items-center gap-3">
+              <span className="text-teal-400 font-mono text-xl">01.</span> Tentang Saya
+            </h2>
+            <div className="grid md:grid-cols-3 gap-8 items-center">
+              <div className="md:col-span-2 text-slate-300 leading-relaxed space-y-4">
+                <p>
+                  Saya memiliki latar belakang pendidikan di bidang Teknik Informatika dengan ketertarikan mendalam pada pengembangan perangkat lunak, pemrograman web modern, dan desain antarmuka.
+                </p>
+                <p>
+                  Terbiasa merancang sistem dari awal hingga tahap deployment, baik menggunakan PHP Native, framework Laravel, maupun teknologi frontend seperti React, serta mengintegrasikan tata letak visual menggunakan Figma dan Canva.
+                </p>
+              </div>
+              <div className="bg-slate-800/60 p-6 rounded-2xl border border-slate-700/60 text-center">
+                <div className="w-20 h-20 bg-teal-500/20 text-teal-400 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">
+                  YN
+                </div>
+                <h3 className="font-semibold text-white">Full-Stack Dev</h3>
+                <p className="text-xs text-slate-400 mt-1">Ready to build your solution</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Skills Section */}
+        <section id="skills" className="py-24 px-6 md:px-16">
+          <div className="max-w-4xl">
+            <h2 className="text-2xl md:text-3xl font-bold text-white mb-10 flex items-center gap-3">
+              <span className="text-teal-400 font-mono text-xl">02.</span> Keahlian & Teknologi
+            </h2>
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+              {['PHP & Laravel', 'React & Vite', 'Tailwind & Bootstrap', 'JavaScript (ES6+)', 'MySQL / Database', 'Figma UI/UX', 'Canva Design', 'Git & GitHub'].map((skill, index) => (
+                <div key={index} className="p-4 rounded-xl bg-slate-800/40 border border-slate-700/60 text-center hover:border-teal-500/50 transition">
+                  <span className="font-semibold text-slate-200">{skill}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Projects Section */}
+        <section id="projects" className="py-24 px-6 md:px-16 bg-slate-950/40">
+          <div className="max-w-4xl">
+            <h2 className="text-2xl md:text-3xl font-bold text-white mb-10 flex items-center gap-3">
+              <span className="text-teal-400 font-mono text-xl">03.</span> Proyek Pilihan
+            </h2>
+            <div className="grid md:grid-cols-2 gap-6">
+              <div className="bg-slate-800/30 border border-slate-700/60 rounded-2xl p-6 flex flex-col justify-between hover:border-teal-500/50 transition">
+                <div>
+                  <h3 className="text-xl font-bold text-white mb-2">Sistem Pendukung Keputusan</h3>
+                  <p className="text-sm text-slate-400 mb-4 leading-relaxed">
+                    Aplikasi web untuk manajemen dan perangkingan data menggunakan metode analitik (seperti AHP/SAW) untuk membantu pengambilan keputusan secara akurat.
+                  </p>
+                </div>
+                <div className="flex flex-wrap gap-2 text-xs font-medium text-teal-400">
+                  <span className="px-2.5 py-1 rounded-md bg-teal-500/10 border border-teal-500/20">PHP</span>
+                  <span className="px-2.5 py-1 rounded-md bg-teal-500/10 border border-teal-500/20">Laravel</span>
+                  <span className="px-2.5 py-1 rounded-md bg-teal-500/10 border border-teal-500/20">Bootstrap</span>
+                </div>
+              </div>
+
+              <div className="bg-slate-800/30 border border-slate-700/60 rounded-2xl p-6 flex flex-col justify-between hover:border-teal-500/50 transition">
+                <div>
+                  <h3 className="text-xl font-bold text-white mb-2">Web Portofolio Modern</h3>
+                  <p className="text-sm text-slate-400 mb-4 leading-relaxed">
+                    Platform web interaktif yang menampilkan profil keahlian dan riwayat proyek dengan performa tinggi menggunakan React dan Tailwind CSS.
+                  </p>
+                </div>
+                <div className="flex flex-wrap gap-2 text-xs font-medium text-teal-400">
+                  <span className="px-2.5 py-1 rounded-md bg-teal-500/10 border border-teal-500/20">React</span>
+                  <span className="px-2.5 py-1 rounded-md bg-teal-500/10 border border-teal-500/20">Tailwind CSS</span>
+                  <span className="px-2.5 py-1 rounded-md bg-teal-500/10 border border-teal-500/20">Vite</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Contact Section */}
+        <section id="contact" className="py-24 px-6 md:px-16 text-left">
+          <div className="max-w-2xl">
+            <h2 className="text-2xl md:text-3xl font-bold text-white mb-4">Mari Terhubung!</h2>
+            <p className="text-slate-400 mb-8">
+              Punya proyek, kolaborasi, atau sekadar ingin berdiskusi? Jangan ragu untuk mengirimkan pesan melalui email atau media sosial saya.
+            </p>
+            <a href="mailto:emailmu@example.com" className="inline-block px-8 py-4 rounded-xl bg-teal-500 text-slate-950 font-semibold hover:bg-teal-400 transition shadow-lg shadow-teal-500/20">
+              Kirim Email
+            </a>
+          </div>
+        </section>
+
+        {/* Footer */}
+        <footer className="py-8 px-6 md:px-16 text-center md:text-left text-xs text-slate-500 border-t border-slate-800 mt-auto">
+          <p>&copy; 2026 Ya' Muhammad Nazar. Built with React, Tailwind CSS & Deployed on Vercel.</p>
+        </footer>
+
+      </main>
+
+    </div>
+  );
+}
