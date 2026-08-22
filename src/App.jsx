@@ -197,16 +197,20 @@ export default function App() {
           </div>
         </section>
 
-        {/* Education Section */}
+{/* Education Section */}
         <section id="education" className="py-24 px-6 md:px-16 border-b border-slate-800/40">
           <div className="max-w-4xl">
             <h2 className="text-2xl md:text-3xl font-bold text-white mb-10 flex items-center gap-3">
               <span className="text-teal-400 font-mono text-xl">02.</span> Riwayat Pendidikan
             </h2>
             
-            <div className="border-l-2 border-teal-500/30 pl-6 ml-4 space-y-12">
+            <div className="relative pl-8 space-y-12">
+              {/* Garis Vertikal Utama */}
+              <div className="absolute left-[7px] top-3 bottom-3 w-0.5 bg-teal-500/30"></div>
+
+              {/* Item 1: S1 */}
               <div className="relative group">
-                <div className="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-slate-950 border-2 border-teal-400 group-hover:bg-teal-400 group-hover:scale-125 transition duration-200 shadow-sm"></div>
+                <div className="absolute -left-8 top-1.5 w-4 h-4 rounded-full bg-slate-950 border-2 border-teal-400 group-hover:bg-teal-400 group-hover:scale-125 transition duration-200 z-10 shadow-sm"></div>
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <span className="text-xs font-mono text-teal-400 font-semibold uppercase tracking-wider">Strata 1 (S1)</span>
                   <span className="px-3 py-1 rounded-full bg-teal-500/10 border border-teal-500/20 text-teal-300 text-xs font-bold font-mono">
@@ -220,8 +224,9 @@ export default function App() {
                 </p>
               </div>
 
+              {/* Item 2: SMA */}
               <div className="relative group">
-                <div className="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-slate-950 border-2 border-teal-400 group-hover:bg-teal-400 group-hover:scale-125 transition duration-200 shadow-sm"></div>
+                <div className="absolute -left-8 top-1.5 w-4 h-4 rounded-full bg-slate-950 border-2 border-teal-400 group-hover:bg-teal-400 group-hover:scale-125 transition duration-200 z-10 shadow-sm"></div>
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <span className="text-xs font-mono text-teal-400 font-semibold uppercase tracking-wider">Sekolah Menengah Atas (SMA)</span>
                 </div>
@@ -231,6 +236,7 @@ export default function App() {
                   Menempuh pendidikan dengan fokus peminatan Ilmu Pengetahuan Alam, membangun dasar logika, analisis sains, dan pemecahan masalah yang kuat.
                 </p>
               </div>
+
             </div>
           </div>
         </section>
