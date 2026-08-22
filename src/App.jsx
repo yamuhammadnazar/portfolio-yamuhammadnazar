@@ -41,14 +41,17 @@ export default function App() {
             <a href="#about" onClick={() => setSidebarOpen(false)} className="hover:text-teal-400 transition flex items-center gap-3">
               <span className="text-teal-400 font-mono text-xs">01.</span> Tentang Saya
             </a>
+            <a href="#education" onClick={() => setSidebarOpen(false)} className="hover:text-teal-400 transition flex items-center gap-3">
+              <span className="text-teal-400 font-mono text-xs">02.</span> Pendidikan
+            </a>
             <a href="#skills" onClick={() => setSidebarOpen(false)} className="hover:text-teal-400 transition flex items-center gap-3">
-              <span className="text-teal-400 font-mono text-xs">02.</span> Keahlian
+              <span className="text-teal-400 font-mono text-xs">03.</span> Keahlian
             </a>
             <a href="#projects" onClick={() => setSidebarOpen(false)} className="hover:text-teal-400 transition flex items-center gap-3">
-              <span className="text-teal-400 font-mono text-xs">03.</span> Proyek
+              <span className="text-teal-400 font-mono text-xs">04.</span> Proyek
             </a>
             <a href="#contact" onClick={() => setSidebarOpen(false)} className="hover:text-teal-400 transition flex items-center gap-3">
-              <span className="text-teal-400 font-mono text-xs">04.</span> Kontak
+              <span className="text-teal-400 font-mono text-xs">05.</span> Kontak
             </a>
           </nav>
         </div>
@@ -108,16 +111,58 @@ export default function App() {
           </div>
         </section>
 
-        {/* Skills Section (UI Upgraded with Modern Glassmorphism & Badges) */}
-        <section id="skills" className="py-24 px-6 md:px-16">
+       {/* Education Section */}
+        <section id="education" className="py-24 px-6 md:px-16">
           <div className="max-w-4xl">
             <h2 className="text-2xl md:text-3xl font-bold text-white mb-10 flex items-center gap-3">
-              <span className="text-teal-400 font-mono text-xl">02.</span> Keahlian & Teknologi
+              <span className="text-teal-400 font-mono text-xl">02.</span> Riwayat Pendidikan
+            </h2>
+            
+            <div className="border-l-2 border-teal-500/30 pl-6 ml-4 space-y-12">
+              
+              {/* S1 */}
+              <div className="relative group">
+                <div className="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-slate-900 border-2 border-teal-400 group-hover:bg-teal-400 transition"></div>
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <span className="text-xs font-mono text-teal-400 font-semibold uppercase tracking-wider">Strata 1 (S1)</span>
+                  <span className="px-3 py-1 rounded-full bg-teal-500/10 border border-teal-500/20 text-teal-300 text-xs font-semibold">
+                    IPK: 3.75 / 4.00
+                  </span>
+                </div>
+                <h3 className="text-xl font-bold text-white mt-1">Teknik Informatika</h3>
+                <p className="text-sm text-slate-400 font-medium mt-0.5">Universitas Muhammadiyah Pontianak</p>
+                <p className="text-sm text-slate-300 mt-3 leading-relaxed">
+                  Fokus mempelajari pengembangan perangkat lunak, algoritma, pemrograman web, manajemen basis data, serta perancangan sistem pendukung keputusan (SPK).
+                </p>
+              </div>
+
+              {/* SMA */}
+              <div className="relative group">
+                <div className="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-slate-900 border-2 border-teal-400 group-hover:bg-teal-400 transition"></div>
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <span className="text-xs font-mono text-teal-400 font-semibold uppercase tracking-wider">Sekolah Menengah Atas (SMA)</span>
+                </div>
+                <h3 className="text-xl font-bold text-white mt-1">Jurusan Ilmu Pengetahuan Alam (IPA)</h3>
+                <p className="text-sm text-slate-400 font-medium mt-0.5">SMA Negeri 1 Ngabang</p>
+                <p className="text-sm text-slate-300 mt-3 leading-relaxed">
+                  Menempuh pendidikan dengan fokus peminatan Ilmu Pengetahuan Alam, membangun dasar logika, analisis sains, dan pemecahan masalah yang kuat.
+                </p>
+              </div>
+
+            </div>
+          </div>
+        </section>
+
+        {/* Skills Section */}
+        <section id="skills" className="py-24 px-6 md:px-16 bg-slate-950/40">
+          <div className="max-w-4xl">
+            <h2 className="text-2xl md:text-3xl font-bold text-white mb-10 flex items-center gap-3">
+              <span className="text-teal-400 font-mono text-xl">03.</span> Keahlian & Teknologi
             </h2>
             
             <div className="grid md:grid-cols-2 gap-8">
               
-              {/* Hard Skills Card */}
+              {/* Hard Skills */}
               <div className="bg-slate-800/30 border border-slate-700/50 rounded-2xl p-6 backdrop-blur-sm hover:border-teal-500/40 transition duration-300">
                 <div className="flex items-center gap-3 mb-6">
                   <div className="p-2.5 rounded-xl bg-teal-500/10 text-teal-400 border border-teal-500/20">
@@ -141,7 +186,7 @@ export default function App() {
                 </div>
               </div>
 
-              {/* Soft Skills Card */}
+              {/* Soft Skills */}
               <div className="bg-slate-800/30 border border-slate-700/50 rounded-2xl p-6 backdrop-blur-sm hover:border-teal-500/40 transition duration-300">
                 <div className="flex items-center gap-3 mb-6">
                   <div className="p-2.5 rounded-xl bg-teal-500/10 text-teal-400 border border-teal-500/20">
@@ -171,10 +216,10 @@ export default function App() {
         </section>
 
         {/* Projects Section */}
-        <section id="projects" className="py-24 px-6 md:px-16 bg-slate-950/40">
+        <section id="projects" className="py-24 px-6 md:px-16">
           <div className="max-w-4xl">
             <h2 className="text-2xl md:text-3xl font-bold text-white mb-10 flex items-center gap-3">
-              <span className="text-teal-400 font-mono text-xl">03.</span> Proyek Pilihan
+              <span className="text-teal-400 font-mono text-xl">04.</span> Proyek Pilihan
             </h2>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-slate-800/30 border border-slate-700/60 rounded-2xl p-6 flex flex-col justify-between hover:border-teal-500/50 transition">
@@ -209,7 +254,7 @@ export default function App() {
         </section>
 
         {/* Contact Section */}
-        <section id="contact" className="py-24 px-6 md:px-16 text-left">
+        <section id="contact" className="py-24 px-6 md:px-16 text-left bg-slate-950/40">
           <div className="max-w-2xl">
             <h2 className="text-2xl md:text-3xl font-bold text-white mb-4">Mari Terhubung!</h2>
             <p className="text-slate-400 mb-8">
