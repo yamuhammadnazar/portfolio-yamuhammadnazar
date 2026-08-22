@@ -108,39 +108,63 @@ export default function App() {
           </div>
         </section>
 
-        {/* Skills Section */}
+        {/* Skills Section (UI Upgraded with Modern Glassmorphism & Badges) */}
         <section id="skills" className="py-24 px-6 md:px-16">
           <div className="max-w-4xl">
             <h2 className="text-2xl md:text-3xl font-bold text-white mb-10 flex items-center gap-3">
               <span className="text-teal-400 font-mono text-xl">02.</span> Keahlian & Teknologi
             </h2>
             
-            {/* Hard Skills */}
-            <div className="mb-10">
-              <h3 className="text-lg font-semibold text-teal-400 mb-4 flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-teal-400"></span> Hard Skills (Teknis)
-              </h3>
-              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
-                {['PHP Native', 'Laravel', 'React & Vite', 'Tailwind & Bootstrap', 'JavaScript (ES6+)', 'MySQL / Database', 'Figma UI/UX', 'Canva Design', 'Git & GitHub'].map((skill, index) => (
-                  <div key={index} className="p-4 rounded-xl bg-slate-800/40 border border-slate-700/60 text-center hover:border-teal-500/50 transition">
-                    <span className="font-semibold text-slate-200">{skill}</span>
+            <div className="grid md:grid-cols-2 gap-8">
+              
+              {/* Hard Skills Card */}
+              <div className="bg-slate-800/30 border border-slate-700/50 rounded-2xl p-6 backdrop-blur-sm hover:border-teal-500/40 transition duration-300">
+                <div className="flex items-center gap-3 mb-6">
+                  <div className="p-2.5 rounded-xl bg-teal-500/10 text-teal-400 border border-teal-500/20">
+                    <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                    </svg>
                   </div>
-                ))}
-              </div>
-            </div>
+                  <div>
+                    <h3 className="text-lg font-bold text-white">Hard Skills</h3>
+                    <p className="text-xs text-slate-400">Keahlian Teknis & Pemrograman</p>
+                  </div>
+                </div>
 
-            {/* Soft Skills */}
-            <div>
-              <h3 className="text-lg font-semibold text-teal-400 mb-4 flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-teal-400"></span> Soft Skills (Interpersonal)
-              </h3>
-              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
-                {['Komunikasi Efektif', 'Kerja Sama Tim', 'Koordinasi & Tim', 'Problem Solving', 'Manajemen Waktu', 'Tanggung Jawab'].map((skill, index) => (
-                  <div key={index} className="p-4 rounded-xl bg-slate-800/40 border border-slate-700/60 text-center hover:border-teal-500/50 transition">
-                    <span className="font-semibold text-slate-200">{skill}</span>
-                  </div>
-                ))}
+                <div className="flex flex-wrap gap-2.5">
+                  {['PHP Native', 'Laravel', 'React & Vite', 'Tailwind CSS', 'Bootstrap', 'JavaScript (ES6+)', 'MySQL / Database', 'Figma UI/UX', 'Canva Design', 'Git & GitHub'].map((skill, index) => (
+                    <span key={index} className="px-3.5 py-2 rounded-xl bg-slate-800/80 text-slate-200 text-xs font-medium border border-slate-700 hover:border-teal-400 hover:text-teal-300 hover:bg-teal-500/5 transition duration-200 flex items-center gap-1.5 shadow-sm">
+                      <span className="w-1.5 h-1.5 rounded-full bg-teal-400"></span>
+                      {skill}
+                    </span>
+                  ))}
+                </div>
               </div>
+
+              {/* Soft Skills Card */}
+              <div className="bg-slate-800/30 border border-slate-700/50 rounded-2xl p-6 backdrop-blur-sm hover:border-teal-500/40 transition duration-300">
+                <div className="flex items-center gap-3 mb-6">
+                  <div className="p-2.5 rounded-xl bg-teal-500/10 text-teal-400 border border-teal-500/20">
+                    <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 className="text-lg font-bold text-white">Soft Skills</h3>
+                    <p className="text-xs text-slate-400">Kemampuan Interpersonal & Organisasi</p>
+                  </div>
+                </div>
+
+                <div className="flex flex-wrap gap-2.5">
+                  {['Komunikasi Efektif', 'Kerja Sama Tim', 'Koordinasi & Organisasi', 'Problem Solving', 'Manajemen Waktu', 'Tanggung Jawab'].map((skill, index) => (
+                    <span key={index} className="px-3.5 py-2 rounded-xl bg-slate-800/80 text-slate-200 text-xs font-medium border border-slate-700 hover:border-teal-400 hover:text-teal-300 hover:bg-teal-500/5 transition duration-200 flex items-center gap-1.5 shadow-sm">
+                      <span className="w-1.5 h-1.5 rounded-full bg-teal-400"></span>
+                      {skill}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
             </div>
 
           </div>
