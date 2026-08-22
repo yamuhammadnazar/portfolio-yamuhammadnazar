@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 
 export default function App() {
   const [sidebarOpen, setSidebarOpen] = useState(false);
+  const [activeTab, setActiveTab] = useState('kuliah');
 
   return (
     <div className="bg-slate-900 text-slate-100 antialiased selection:bg-teal-500 selection:text-white min-h-screen flex flex-col md:flex-row relative overflow-x-hidden">
@@ -44,14 +45,17 @@ export default function App() {
             <a href="#education" onClick={() => setSidebarOpen(false)} className="hover:text-teal-400 transition flex items-center gap-3">
               <span className="text-teal-400 font-mono text-xs">02.</span> Pendidikan
             </a>
+            <a href="#organization" onClick={() => setSidebarOpen(false)} className="hover:text-teal-400 transition flex items-center gap-3">
+              <span className="text-teal-400 font-mono text-xs">03.</span> Organisasi
+            </a>
             <a href="#skills" onClick={() => setSidebarOpen(false)} className="hover:text-teal-400 transition flex items-center gap-3">
-              <span className="text-teal-400 font-mono text-xs">03.</span> Keahlian
+              <span className="text-teal-400 font-mono text-xs">04.</span> Keahlian
             </a>
             <a href="#projects" onClick={() => setSidebarOpen(false)} className="hover:text-teal-400 transition flex items-center gap-3">
-              <span className="text-teal-400 font-mono text-xs">04.</span> Proyek
+              <span className="text-teal-400 font-mono text-xs">05.</span> Proyek
             </a>
             <a href="#contact" onClick={() => setSidebarOpen(false)} className="hover:text-teal-400 transition flex items-center gap-3">
-              <span className="text-teal-400 font-mono text-xs">05.</span> Kontak
+              <span className="text-teal-400 font-mono text-xs">06.</span> Kontak
             </a>
           </nav>
         </div>
@@ -111,7 +115,7 @@ export default function App() {
           </div>
         </section>
 
-       {/* Education Section */}
+        {/* Education Section */}
         <section id="education" className="py-24 px-6 md:px-16">
           <div className="max-w-4xl">
             <h2 className="text-2xl md:text-3xl font-bold text-white mb-10 flex items-center gap-3">
@@ -119,8 +123,6 @@ export default function App() {
             </h2>
             
             <div className="border-l-2 border-teal-500/30 pl-6 ml-4 space-y-12">
-              
-              {/* S1 */}
               <div className="relative group">
                 <div className="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-slate-900 border-2 border-teal-400 group-hover:bg-teal-400 transition"></div>
                 <div className="flex flex-wrap items-center justify-between gap-2">
@@ -136,7 +138,6 @@ export default function App() {
                 </p>
               </div>
 
-              {/* SMA */}
               <div className="relative group">
                 <div className="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-slate-900 border-2 border-teal-400 group-hover:bg-teal-400 transition"></div>
                 <div className="flex flex-wrap items-center justify-between gap-2">
@@ -148,21 +149,123 @@ export default function App() {
                   Menempuh pendidikan dengan fokus peminatan Ilmu Pengetahuan Alam, membangun dasar logika, analisis sains, dan pemecahan masalah yang kuat.
                 </p>
               </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Organization Section (Tabbed Navigation) */}
+        <section id="organization" className="py-24 px-6 md:px-16 bg-slate-950/40">
+          <div className="max-w-4xl">
+            <h2 className="text-2xl md:text-3xl font-bold text-white mb-8 flex items-center gap-3">
+              <span className="text-teal-400 font-mono text-xl">03.</span> Riwayat Organisasi
+            </h2>
+            
+            {/* Tab Buttons */}
+            <div className="flex gap-3 mb-8">
+              <button
+                onClick={() => setActiveTab('kuliah')}
+                className={`px-5 py-2.5 rounded-xl text-xs font-semibold tracking-wider uppercase transition border ${
+                  activeTab === 'kuliah'
+                    ? 'bg-teal-500 text-slate-950 border-teal-500 shadow-lg shadow-teal-500/20'
+                    : 'bg-slate-800/50 text-slate-400 border-slate-700/60 hover:text-white hover:border-slate-600'
+                }`}
+              >
+                Perguruan Tinggi
+              </button>
+              <button
+                onClick={() => setActiveTab('sma')}
+                className={`px-5 py-2.5 rounded-xl text-xs font-semibold tracking-wider uppercase transition border ${
+                  activeTab === 'sma'
+                    ? 'bg-teal-500 text-slate-950 border-teal-500 shadow-lg shadow-teal-500/20'
+                    : 'bg-slate-800/50 text-slate-400 border-slate-700/60 hover:text-white hover:border-slate-600'
+                }`}
+              >
+                Sekolah Menengah Atas (SMA)
+              </button>
+            </div>
+
+            {/* Tab Content */}
+            <div className="space-y-6">
+              
+              {activeTab === 'kuliah' && (
+                <div className="bg-slate-800/30 border border-slate-700/60 rounded-2xl p-6 md:p-8 transition-all duration-300">
+                  <div className="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-4">
+                    <div>
+                      <h3 className="text-xl font-bold text-white">Himpunan Mahasiswa Informatika</h3>
+                      <span className="text-xs font-mono px-3 py-1 rounded-full bg-teal-500/10 text-teal-400 border border-teal-500/20 inline-block mt-2">
+                        Sekretaris Himpunan
+                      </span>
+                    </div>
+                    <span className="text-sm font-medium text-slate-400">Universitas Muhammadiyah Pontianak</span>
+                  </div>
+                  <p className="text-sm text-slate-300 leading-relaxed">
+                    Bertanggung jawab atas administrasi keorganisasian, pengelolaan surat-menyurat, koordinasi program kerja, serta membantu kelancaran komunikasi internal dan eksternal himpunan.
+                  </p>
+                </div>
+              )}
+
+              {activeTab === 'sma' && (
+                <div className="space-y-6">
+                  <div className="bg-slate-800/30 border border-slate-700/60 rounded-2xl p-6 transition-all duration-300">
+                    <div className="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-4">
+                      <div>
+                        <h3 className="text-xl font-bold text-white">Palang Merah Remaja (PMR)</h3>
+                        <span className="text-xs font-mono px-3 py-1 rounded-full bg-teal-500/10 text-teal-400 border border-teal-500/20 inline-block mt-2">
+                          Ketua Unit Umum & Ketua Diklat
+                        </span>
+                      </div>
+                      <span className="text-sm font-medium text-slate-400">SMA Negeri 1 Ngabang</span>
+                    </div>
+                    <p className="text-sm text-slate-300 leading-relaxed">
+                      Memimpin operasional unit umum serta merancang dan mengepalai program pendidikan dan pelatihan (diklat) anggota baru untuk membangun kedisiplinan dan kesiapsiagaan.
+                    </p>
+                  </div>
+
+                  <div className="bg-slate-800/30 border border-slate-700/60 rounded-2xl p-6 transition-all duration-300">
+                    <div className="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-4">
+                      <div>
+                        <h3 className="text-xl font-bold text-white">Organisasi Siswa Intra Sekolah (OSIS)</h3>
+                        <span className="text-xs font-mono px-3 py-1 rounded-full bg-teal-500/10 text-teal-400 border border-teal-500/20 inline-block mt-2">
+                          Sekretaris
+                        </span>
+                      </div>
+                      <span className="text-sm font-medium text-slate-400">SMA Negeri 1 Ngabang</span>
+                    </div>
+                    <p className="text-sm text-slate-300 leading-relaxed">
+                      Mengelola administrasi kesekretariatan tingkat sekolah, mencatat hasil rapat koordinasi, serta mendukung pelaksanaan berbagai kegiatan kesiswaan.
+                    </p>
+                  </div>
+
+                  <div className="bg-slate-800/30 border border-slate-700/60 rounded-2xl p-6 transition-all duration-300">
+                    <div className="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-4">
+                      <div>
+                        <h3 className="text-xl font-bold text-white">Rohani Islam (Rohis)</h3>
+                        <span className="text-xs font-mono px-3 py-1 rounded-full bg-teal-500/10 text-teal-400 border border-teal-500/20 inline-block mt-2">
+                          Bendahara
+                        </span>
+                      </div>
+                      <span className="text-sm font-medium text-slate-400">SMA Negeri 1 Ngabang</span>
+                    </div>
+                    <p className="text-sm text-slate-300 leading-relaxed">
+                      Mengelola pencatatan keuangan organisasi, menyusun laporan anggaran kegiatan kerohanian, serta memastikan transparansi dana kas berjalan dengan baik.
+                    </p>
+                  </div>
+                </div>
+              )}
 
             </div>
           </div>
         </section>
 
         {/* Skills Section */}
-        <section id="skills" className="py-24 px-6 md:px-16 bg-slate-950/40">
+        <section id="skills" className="py-24 px-6 md:px-16">
           <div className="max-w-4xl">
             <h2 className="text-2xl md:text-3xl font-bold text-white mb-10 flex items-center gap-3">
-              <span className="text-teal-400 font-mono text-xl">03.</span> Keahlian & Teknologi
+              <span className="text-teal-400 font-mono text-xl">04.</span> Keahlian & Teknologi
             </h2>
             
             <div className="grid md:grid-cols-2 gap-8">
               
-              {/* Hard Skills */}
               <div className="bg-slate-800/30 border border-slate-700/50 rounded-2xl p-6 backdrop-blur-sm hover:border-teal-500/40 transition duration-300">
                 <div className="flex items-center gap-3 mb-6">
                   <div className="p-2.5 rounded-xl bg-teal-500/10 text-teal-400 border border-teal-500/20">
@@ -186,7 +289,6 @@ export default function App() {
                 </div>
               </div>
 
-              {/* Soft Skills */}
               <div className="bg-slate-800/30 border border-slate-700/50 rounded-2xl p-6 backdrop-blur-sm hover:border-teal-500/40 transition duration-300">
                 <div className="flex items-center gap-3 mb-6">
                   <div className="p-2.5 rounded-xl bg-teal-500/10 text-teal-400 border border-teal-500/20">
@@ -216,10 +318,10 @@ export default function App() {
         </section>
 
         {/* Projects Section */}
-        <section id="projects" className="py-24 px-6 md:px-16">
+        <section id="projects" className="py-24 px-6 md:px-16 bg-slate-950/40">
           <div className="max-w-4xl">
             <h2 className="text-2xl md:text-3xl font-bold text-white mb-10 flex items-center gap-3">
-              <span className="text-teal-400 font-mono text-xl">04.</span> Proyek Pilihan
+              <span className="text-teal-400 font-mono text-xl">05.</span> Proyek Pilihan
             </h2>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-slate-800/30 border border-slate-700/60 rounded-2xl p-6 flex flex-col justify-between hover:border-teal-500/50 transition">
@@ -254,7 +356,7 @@ export default function App() {
         </section>
 
         {/* Contact Section */}
-        <section id="contact" className="py-24 px-6 md:px-16 text-left bg-slate-950/40">
+        <section id="contact" className="py-24 px-6 md:px-16 text-left">
           <div className="max-w-2xl">
             <h2 className="text-2xl md:text-3xl font-bold text-white mb-4">Mari Terhubung!</h2>
             <p className="text-slate-400 mb-8">
