@@ -38,24 +38,27 @@ export default function App() {
       <aside className={`fixed top-16 bottom-0 left-0 z-40 w-72 bg-slate-950 border-r border-slate-800 p-8 flex flex-col justify-between transition-transform duration-300 ease-in-out ${sidebarOpen ? 'translate-x-0' : '-translate-x-full'}`}>
         <div>
           <div className="text-xs font-mono uppercase tracking-wider text-slate-500 mb-6">Menu Navigasi</div>
-          <nav className="flex flex-col space-y-6 text-sm font-medium text-slate-400">
+          <nav className="flex flex-col space-y-5 text-sm font-medium text-slate-400">
             <a href="#about" onClick={() => setSidebarOpen(false)} className="hover:text-teal-400 transition flex items-center gap-3">
               <span className="text-teal-400 font-mono text-xs">01.</span> Tentang Saya
             </a>
             <a href="#education" onClick={() => setSidebarOpen(false)} className="hover:text-teal-400 transition flex items-center gap-3">
               <span className="text-teal-400 font-mono text-xs">02.</span> Pendidikan
             </a>
+            <a href="#experience" onClick={() => setSidebarOpen(false)} className="hover:text-teal-400 transition flex items-center gap-3">
+              <span className="text-teal-400 font-mono text-xs">03.</span> Pengalaman
+            </a>
             <a href="#organization" onClick={() => setSidebarOpen(false)} className="hover:text-teal-400 transition flex items-center gap-3">
-              <span className="text-teal-400 font-mono text-xs">03.</span> Organisasi
+              <span className="text-teal-400 font-mono text-xs">04.</span> Organisasi
             </a>
             <a href="#skills" onClick={() => setSidebarOpen(false)} className="hover:text-teal-400 transition flex items-center gap-3">
-              <span className="text-teal-400 font-mono text-xs">04.</span> Keahlian
+              <span className="text-teal-400 font-mono text-xs">05.</span> Keahlian
             </a>
             <a href="#projects" onClick={() => setSidebarOpen(false)} className="hover:text-teal-400 transition flex items-center gap-3">
-              <span className="text-teal-400 font-mono text-xs">05.</span> Proyek
+              <span className="text-teal-400 font-mono text-xs">06.</span> Proyek
             </a>
             <a href="#contact" onClick={() => setSidebarOpen(false)} className="hover:text-teal-400 transition flex items-center gap-3">
-              <span className="text-teal-400 font-mono text-xs">06.</span> Kontak
+              <span className="text-teal-400 font-mono text-xs">07.</span> Kontak
             </a>
           </nav>
         </div>
@@ -153,11 +156,121 @@ export default function App() {
           </div>
         </section>
 
+        {/* Experience Section (Riwayat Pekerjaan & Magang) */}
+        <section id="experience" className="py-24 px-6 md:px-16 bg-slate-950/40">
+          <div className="max-w-4xl">
+            <h2 className="text-2xl md:text-3xl font-bold text-white mb-10 flex items-center gap-3">
+              <span className="text-teal-400 font-mono text-xl">03.</span> Riwayat Pekerjaan & Magang
+            </h2>
+            
+            <div className="space-y-6">
+              
+              <div className="bg-slate-800/30 border border-slate-700/60 rounded-2xl p-6 md:p-8">
+                <div className="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-3">
+                  <div>
+                    <h3 className="text-xl font-bold text-white">Pengelola Fasilitas Umum Rutan Kelas IIA Pontianak</h3>
+                    <span className="text-xs font-mono px-3 py-1 rounded-full bg-teal-500/10 text-teal-400 border border-teal-500/20 inline-block mt-2">
+                      Magang &bull; Kementerian Imigrasi dan Pemasyarakatan
+                    </span>
+                  </div>
+                  <span className="text-xs font-mono text-teal-300 bg-slate-900/80 px-3 py-1.5 rounded-lg border border-slate-800">
+                    Nov 2025 - Mei 2026
+                  </span>
+                </div>
+                <p className="text-xs text-slate-400 mb-3">Pontianak Tenggara, Kalimantan Barat &bull; Di lokasi</p>
+                <p className="text-sm text-slate-300 leading-relaxed">
+                  Mengelola dan mengoptimalkan penataan fasilitas umum di lingkungan Rutan Kelas IIA Pontianak guna mendukung kenyamanan dan ketertiban operasional fasilitas pemasyarakatan.
+                </p>
+              </div>
+
+              <div className="bg-slate-800/30 border border-slate-700/60 rounded-2xl p-6 md:p-8">
+                <div className="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-3">
+                  <div>
+                    <h3 className="text-xl font-bold text-white">Social Media Manager (Personal Project) | 404TechNotFound</h3>
+                    <span className="text-xs font-mono px-3 py-1 rounded-full bg-teal-500/10 text-teal-400 border border-teal-500/20 inline-block mt-2">
+                      Freelance / Pekerja Lepas
+                    </span>
+                  </div>
+                  <span className="text-xs font-mono text-teal-300 bg-slate-900/80 px-3 py-1.5 rounded-lg border border-slate-800">
+                    Jul 2025 - Jun 2026
+                  </span>
+                </div>
+                <p className="text-xs text-slate-400 mb-3">Kalimantan Barat &bull; Gabungan &bull; Alat: Meta Business Suite & Canva</p>
+                <ul className="text-sm text-slate-300 space-y-2 list-disc list-inside leading-relaxed">
+                  <li>Membuat, mengelola, dan mengembangkan akun Instagram pribadi dengan fokus pada konten edukasi IT & teknologi.</li>
+                  <li>Merancang semua materi visual menggunakan Canva dan menerapkan strategi <i>content planning</i> secara konsisten.</li>
+                  <li>Berhasil meningkatkan followers organik dan engagement dengan konten yang informatif serta interaktif.</li>
+                  <li>Melakukan analisis performa akun secara berkala melalui Instagram Insight.</li>
+                </ul>
+              </div>
+
+              <div className="bg-slate-800/30 border border-slate-700/60 rounded-2xl p-6 md:p-8">
+                <div className="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-3">
+                  <div>
+                    <h3 className="text-xl font-bold text-white">Social Media Designer Intern</h3>
+                    <span className="text-xs font-mono px-3 py-1 rounded-full bg-teal-500/10 text-teal-400 border border-teal-500/20 inline-block mt-2">
+                      Magang &bull; Diskominfo Kubu Raya
+                    </span>
+                  </div>
+                  <span className="text-xs font-mono text-teal-300 bg-slate-900/80 px-3 py-1.5 rounded-lg border border-slate-800">
+                    Mar 2025 - Apr 2025
+                  </span>
+                </div>
+                <p className="text-xs text-slate-400 mb-3">Kubu Raya &bull; Di lokasi</p>
+                <ul className="text-sm text-slate-300 space-y-2 list-disc list-inside leading-relaxed">
+                  <li>Mendesain feed dan story Instagram untuk menyampaikan informasi publik yang menarik serta informatif.</li>
+                  <li>Membantu peliputan kegiatan mingguan "Kubu Raya Sepekan" untuk publikasi berita dan dokumentasi visual.</li>
+                  <li>Menyesuaikan identitas visual agar mudah dipahami audiens dan sejalan dengan komunikasi instansi.</li>
+                </ul>
+              </div>
+
+              <div className="bg-slate-800/30 border border-slate-700/60 rounded-2xl p-6 md:p-8">
+                <div className="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-3">
+                  <div>
+                    <h3 className="text-xl font-bold text-white">Lecturer Project Assistant & Social Media Specialist</h3>
+                    <span className="text-xs font-mono px-3 py-1 rounded-full bg-teal-500/10 text-teal-400 border border-teal-500/20 inline-block mt-2">
+                      Paruh Waktu &bull; Universitas Muhammadiyah Pontianak
+                    </span>
+                  </div>
+                  <span className="text-xs font-mono text-teal-300 bg-slate-900/80 px-3 py-1.5 rounded-lg border border-slate-800">
+                    Jun 2024 - Feb 2025
+                  </span>
+                </div>
+                <p className="text-xs text-slate-400 mb-3">Pontianak &bull; Di lokasi &bull; Instagram @kursus.labumptk</p>
+                <ul className="text-sm text-slate-300 space-y-2 list-disc list-inside leading-relaxed">
+                  <li>Menyiapkan absensi peserta, mengatur jadwal kegiatan laboratorium, kursus pemrograman C++, dan menempel brosur di mading sekolah.</li>
+                  <li>Mengelola konten Instagram @kursus.labumptk secara menyeluruh (feed, reels, story) untuk membangun brand kursus.</li>
+                  <li>Mengelola WhatsApp Business untuk pelayanan, komunikasi, dan peningkatan responsivitas calon peserta kursus.</li>
+                </ul>
+              </div>
+
+              <div className="bg-slate-800/30 border border-slate-700/60 rounded-2xl p-6 md:p-8">
+                <div className="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-3">
+                  <div>
+                    <h3 className="text-xl font-bold text-white">Shopee Seller & Social Media Admin</h3>
+                    <span className="text-xs font-mono px-3 py-1 rounded-full bg-teal-500/10 text-teal-400 border border-teal-500/20 inline-block mt-2">
+                      Pekerja Lepas / Purnawaktu &bull; Shopee & Markas Percetakan
+                    </span>
+                  </div>
+                  <span className="text-xs font-mono text-teal-300 bg-slate-900/80 px-3 py-1.5 rounded-lg border border-slate-800">
+                    Jul 2020 - Mar 2021
+                  </span>
+                </div>
+                <p className="text-xs text-slate-400 mb-3">Ngabang, Kalimantan Barat &bull; Di lokasi</p>
+                <p className="text-sm text-slate-300 leading-relaxed">
+                  Berpengalaman mengelola toko online menggunakan platform Shopee Seller, merawat katalog penjualan, melayani interaksi pelanggan secara responsif, serta mengelola media sosial Markas Percetakan untuk meningkatkan jangkauan bisnis lokal.
+                </p>
+              </div>
+
+            </div>
+          </div>
+        </section>
+
         {/* Organization Section (Tabbed Navigation) */}
-        <section id="organization" className="py-24 px-6 md:px-16 bg-slate-950/40">
+        <section id="organization" className="py-24 px-6 md:px-16">
           <div className="max-w-4xl">
             <h2 className="text-2xl md:text-3xl font-bold text-white mb-8 flex items-center gap-3">
-              <span className="text-teal-400 font-mono text-xl">03.</span> Riwayat Organisasi
+              <span className="text-teal-400 font-mono text-xl">04.</span> Riwayat Organisasi
             </h2>
             
             {/* Tab Buttons */}
@@ -188,19 +301,51 @@ export default function App() {
             <div className="space-y-6">
               
               {activeTab === 'kuliah' && (
-                <div className="bg-slate-800/30 border border-slate-700/60 rounded-2xl p-6 md:p-8 transition-all duration-300">
-                  <div className="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-4">
-                    <div>
-                      <h3 className="text-xl font-bold text-white">Himpunan Mahasiswa Informatika</h3>
-                      <span className="text-xs font-mono px-3 py-1 rounded-full bg-teal-500/10 text-teal-400 border border-teal-500/20 inline-block mt-2">
-                        Sekretaris Himpunan
-                      </span>
+                <div className="space-y-6">
+                  <div className="bg-slate-800/30 border border-slate-700/60 rounded-2xl p-6 md:p-8 transition-all duration-300">
+                    <div className="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-4">
+                      <div>
+                        <h3 className="text-xl font-bold text-white">Himpunan Mahasiswa Informatika (HMIF)</h3>
+                        <span className="text-xs font-mono px-3 py-1 rounded-full bg-teal-500/10 text-teal-400 border border-teal-500/20 inline-block mt-2">
+                          Sekretaris Himpunan (Okt 2023 - Sep 2024)
+                        </span>
+                      </div>
+                      <span className="text-sm font-medium text-slate-400">Universitas Muhammadiyah Pontianak</span>
                     </div>
-                    <span className="text-sm font-medium text-slate-400">Universitas Muhammadiyah Pontianak</span>
+                    <p className="text-sm text-slate-300 leading-relaxed">
+                      Bertanggung jawab atas administrasi keorganisasian, pengelolaan surat-menyurat, koordinasi program kerja, serta membantu kelancaran komunikasi internal dan eksternal himpunan.
+                    </p>
                   </div>
-                  <p className="text-sm text-slate-300 leading-relaxed">
-                    Bertanggung jawab atas administrasi keorganisasian, pengelolaan surat-menyurat, koordinasi program kerja, serta membantu kelancaran komunikasi internal dan eksternal himpunan.
-                  </p>
+
+                  <div className="bg-slate-800/30 border border-slate-700/60 rounded-2xl p-6 md:p-8 transition-all duration-300">
+                    <div className="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-4">
+                      <div>
+                        <h3 className="text-xl font-bold text-white">Community Service Program (KKN/KKU)</h3>
+                        <span className="text-xs font-mono px-3 py-1 rounded-full bg-teal-500/10 text-teal-400 border border-teal-500/20 inline-block mt-2">
+                          Secretary (Jun 2024 - Agu 2024)
+                        </span>
+                      </div>
+                      <span className="text-sm font-medium text-slate-400">Desa Mendalok, Sungai Kunyit</span>
+                    </div>
+                    <p className="text-sm text-slate-300 leading-relaxed">
+                      Menyusun proposal kerja, mencatat dan menyusun laporan harian/akhir secara sistematis, berkoordinasi dengan pembimbing serta pemerintah desa, bertindak sebagai moderator seminar hasil, dan mengelola administrasi program KKN.
+                    </p>
+                  </div>
+
+                  <div className="bg-slate-800/30 border border-slate-700/60 rounded-2xl p-6 md:p-8 transition-all duration-300">
+                    <div className="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-4">
+                      <div>
+                        <h3 className="text-xl font-bold text-white">Panitia 17 Agustus Desa Mendalok</h3>
+                        <span className="text-xs font-mono px-3 py-1 rounded-full bg-teal-500/10 text-teal-400 border border-teal-500/20 inline-block mt-2">
+                          Secretary (Agu 2024)
+                        </span>
+                      </div>
+                      <span className="text-sm font-medium text-slate-400">Sungai Kunyit, Kalimantan Barat</span>
+                    </div>
+                    <p className="text-sm text-slate-300 leading-relaxed">
+                      Berkoordinasi dengan perangkat desa dalam penyusunan proposal kegiatan peringatan 17 Agustus, mengelola administrasi surat-menyurat, serta mendokumentasikan agenda laporan kegiatan panitia.
+                    </p>
+                  </div>
                 </div>
               )}
 
@@ -258,10 +403,10 @@ export default function App() {
         </section>
 
         {/* Skills Section */}
-        <section id="skills" className="py-24 px-6 md:px-16">
+        <section id="skills" className="py-24 px-6 md:px-16 bg-slate-950/40">
           <div className="max-w-4xl">
             <h2 className="text-2xl md:text-3xl font-bold text-white mb-10 flex items-center gap-3">
-              <span className="text-teal-400 font-mono text-xl">04.</span> Keahlian & Teknologi
+              <span className="text-teal-400 font-mono text-xl">05.</span> Keahlian & Teknologi
             </h2>
             
             <div className="grid md:grid-cols-2 gap-8">
@@ -280,7 +425,7 @@ export default function App() {
                 </div>
 
                 <div className="flex flex-wrap gap-2.5">
-                  {['PHP Native', 'Laravel', 'React & Vite', 'Tailwind CSS', 'Bootstrap', 'JavaScript (ES6+)', 'MySQL / Database', 'Figma UI/UX', 'Canva Design', 'Git & GitHub'].map((skill, index) => (
+                  {['PHP Native', 'Laravel', 'React & Vite', 'Tailwind CSS', 'Bootstrap', 'JavaScript (ES6+)', 'MySQL / Database', 'Figma UI/UX', 'Canva Design', 'Git & GitHub', 'Meta Business Suite', 'Instagram Ads'].map((skill, index) => (
                     <span key={index} className="px-3.5 py-2 rounded-xl bg-slate-800/80 text-slate-200 text-xs font-medium border border-slate-700 hover:border-teal-400 hover:text-teal-300 hover:bg-teal-500/5 transition duration-200 flex items-center gap-1.5 shadow-sm">
                       <span className="w-1.5 h-1.5 rounded-full bg-teal-400"></span>
                       {skill}
@@ -303,7 +448,7 @@ export default function App() {
                 </div>
 
                 <div className="flex flex-wrap gap-2.5">
-                  {['Komunikasi Efektif', 'Kerja Sama Tim', 'Koordinasi & Organisasi', 'Problem Solving', 'Manajemen Waktu', 'Tanggung Jawab'].map((skill, index) => (
+                  {['Komunikasi Efektif', 'Kerja Sama Tim', 'Koordinasi & Organisasi', 'Problem Solving', 'Manajemen Waktu', 'Tanggung Jawab', 'Social Media Marketing', 'Microsoft Word'].map((skill, index) => (
                     <span key={index} className="px-3.5 py-2 rounded-xl bg-slate-800/80 text-slate-200 text-xs font-medium border border-slate-700 hover:border-teal-400 hover:text-teal-300 hover:bg-teal-500/5 transition duration-200 flex items-center gap-1.5 shadow-sm">
                       <span className="w-1.5 h-1.5 rounded-full bg-teal-400"></span>
                       {skill}
@@ -318,10 +463,10 @@ export default function App() {
         </section>
 
         {/* Projects Section */}
-        <section id="projects" className="py-24 px-6 md:px-16 bg-slate-950/40">
+        <section id="projects" className="py-24 px-6 md:px-16">
           <div className="max-w-4xl">
             <h2 className="text-2xl md:text-3xl font-bold text-white mb-10 flex items-center gap-3">
-              <span className="text-teal-400 font-mono text-xl">05.</span> Proyek Pilihan
+              <span className="text-teal-400 font-mono text-xl">06.</span> Proyek Pilihan
             </h2>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-slate-800/30 border border-slate-700/60 rounded-2xl p-6 flex flex-col justify-between hover:border-teal-500/50 transition">
@@ -356,7 +501,7 @@ export default function App() {
         </section>
 
         {/* Contact Section */}
-        <section id="contact" className="py-24 px-6 md:px-16 text-left">
+        <section id="contact" className="py-24 px-6 md:px-16 text-left bg-slate-950/40">
           <div className="max-w-2xl">
             <h2 className="text-2xl md:text-3xl font-bold text-white mb-4">Mari Terhubung!</h2>
             <p className="text-slate-400 mb-8">
